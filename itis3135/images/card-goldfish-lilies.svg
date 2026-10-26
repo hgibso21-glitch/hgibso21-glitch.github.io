@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title">
+  <title id="title">Goldfish among water lilies</title>
+  <rect width="600" height="400" fill="#82b7a1"/>
+  <path d="M0 92 Q150 45 300 94 T600 82 V400 H0Z" fill="#508d82"/>
+  <g fill="#a9c978" stroke="#64844f" stroke-width="4">
+    <path d="M68 275 Q103 204 174 243 Q170 301 68 275Z"/>
+    <path d="M405 305 Q461 226 535 262 Q515 321 405 305Z"/>
+  </g>
+  <g fill="#f7d9e5" stroke="#da8eae" stroke-width="3">
+    <path d="M137 210 Q145 156 166 203 Q192 157 190 215 Q238 195 207 233 Q247 256 199 257 Q192 304 168 265 Q139 300 144 257 Q99 269 132 237 Q98 207 137 210Z"/>
+  </g>
+  <g fill="#f0a23f" stroke="#a95834" stroke-width="5">
+    <path d="M230 286 Q276 244 347 270 Q380 286 348 309 Q280 336 230 297Z"/>
+    <path d="M240 278 Q203 247 197 229 Q233 235 255 260Z"/>
+    <path d="M241 302 Q206 327 202 346 Q235 337 259 314Z"/>
+    <path d="M341 270 Q390 245 406 256 Q389 279 363 284Z"/>
+  </g>
+  <circle cx="326" cy="275" r="5" fill="#342d34"/>
+  <circle cx="468" cy="151" r="8" fill="#d6eee2" opacity=".8"/>
+  <circle cx="500" cy="181" r="5" fill="#d6eee2" opacity=".8"/>
+</svg>

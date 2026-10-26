@@ -3,24 +3,34 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Haylee Gibson's Hopeful Goldfish | ITIS3135 | Product Landing Page</title>
+        <title>Haylee Gibson's Hopeful Goldfish | ITIS3135 | Hopeful Goldfish Pond Shop</title>
         <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
         <link rel="manifest" href="images/site.webmanifest">
         <link rel="stylesheet" href="styles/default.css">
-        <script src="scripts/HTMLInclude.min.js"></script>
-        <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
         <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script> 
     </head>
     <body>
-        <div data-include="components/header.html"></div>
+        <div data-include="components/header.html"></div> <!--header included div-->
         <hr>
         <main>
-            <h2>Product Landing Page</h2>
+            <h2>Hopeful Goldfish Pond Shop</h2>
+            <section class="product-hero" aria-labelledby="product-heading"> <!--product-hero class-->
+                <div> <!--product-hero content div-->
+                    <h3 id="product-heading">Share A Little Sunshine</h3> <!--product-heading id-->
+                    <p>Send a thoughtful note with our illustrated goldfish pond greeting cards. Each design celebrates friendship, fresh starts, and small moments of joy.</p>
+                    <p><a class="link" href="cards.html">Explore the greeting card collection</a></p> <!--link class to cards.html-->
+                </div>
+                <img src="images/card-goldfish-sunrise.svg" alt="Illustrated goldfish swimming through a pond at sunrise">
+            </section>
+            <section class="product-details" aria-labelledby="details-heading"> <!--product-details class-->
+                <h3 id="details-heading">A Card For Every Kind Thought</h3> <!--details-heading id-->
+                <p>Choose from six original pond-inspired designs, from peaceful moonlit waters to bright, hopeful mornings. Find a favorite for someone special, or browse the <a class="link" href="inventory.html">Hopeful Goldfish book inventory</a> for another thoughtful gift.</p>
+            </section>
         </main>
         <hr>
-        <div data-include="components/footer.html"></div>
+        <div data-include="components/footer.html"></div> <!--footer included div-->
         <script src="scripts/HTMLInclude.min.js"></script>
         <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     </body>

@@ -1,18 +1,22 @@
 <footer>
-    <div class="links">
+    <nav class="footer-links" aria-label="Profile and site links">
         <p>
-            <strong>Links: </strong>
             <a href="https://webpages.charlotte.edu/hgibso21/">CLT Web</a> |
-            <a href="https://hgibso21-glitch.github.io/">GitHub.io</a> |
             <a href="https://github.com/hgibso21-glitch">GitHub</a> |
+            <a href="https://hgibso21-glitch.github.io/">GitHub.io</a> |
+            <a href="https://hgibso21-glitch.github.io/itis3135/">ITIS3135</a> |
             <a href="https://www.freecodecamp.org/hgibso21">freeCodeCamp</a> |
             <a href="https://www.codecademy.com/profiles/hgibso21">Codecademy</a> |
             <a href="https://www.linkedin.com/in/haylee-gibson-977823389/">LinkedIn</a>
         </p>
-    </div>
+    </nav>
     <p class="copyright"><em>Designed by <a href="gibby-designs.domain/index.html">Gibby Designs</a> ©2026 | Certified in <a href="https://www.freecodecamp.org/hgibso21">Responsive Web Design</a></em></p>
+    <nav class="validation-links" aria-label="Validation links">
+        <a id="validation_link_html" href="https://validator.w3.org/nu/">Validate HTML</a>
+        <a id="validation_link_css" href="https://jigsaw.w3.org/css-validator/">Validate CSS</a>
+    </nav>
     <script>
-    document.getElementById("validation_link_html").setAttribute("href","https://validator.w3.org/check?uri=" + location.href);
-    document.getElementById("validation_link_css").setAttribute("href","https://jigsaw.w3.org/css-validator/validator?uri=" + location.href);
+        document.getElementById("validation_link_html").setAttribute("href", "https://validator.w3.org/nu/?doc=" + encodeURIComponent(location.href));
+        document.getElementById("validation_link_css").setAttribute("href", "https://jigsaw.w3.org/css-validator/validator?uri=" + encodeURIComponent(location.href));
     </script>
 </footer>

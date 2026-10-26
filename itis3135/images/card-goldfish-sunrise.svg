@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title">
+  <title id="title">Goldfish at sunrise</title>
+  <defs>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#f6c76b"/><stop offset="1" stop-color="#4c9b9a"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#water)"/>
+  <circle cx="300" cy="128" r="68" fill="#fff2bf"/>
+  <path d="M0 236 Q120 216 240 238 T480 236 T720 238 V400 H0Z" fill="#397d78" opacity=".65"/>
+  <path d="M112 315 Q160 255 208 315 Q160 340 112 315Z" fill="#a8c978"/>
+  <path d="M164 315 Q226 245 278 316 Q221 339 164 315Z" fill="#d2df8d"/>
+  <g fill="#e78a35" stroke="#9f542f" stroke-width="5">
+    <path d="M240 250 Q295 198 383 235 Q423 251 383 278 Q304 310 240 263Z"/>
+    <path d="M251 247 Q208 211 202 190 Q244 199 270 226Z"/>
+    <path d="M254 274 Q213 302 207 323 Q249 311 274 286Z"/>
+    <path d="M372 235 Q430 203 448 214 Q431 245 400 250Z"/>
+  </g>
+  <circle cx="356" cy="240" r="6" fill="#342d34"/>
+  <path d="M55 369 Q70 303 88 292 M75 369 Q111 323 126 320 M523 369 Q520 309 500 290" fill="none" stroke="#c4d887" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title">
+  <defs>
+    <linearGradient id="pond" x2="0" y2="1"><stop stop-color="#bbd8ac"/><stop offset="1" stop-color="#4e9d9b"/></linearGradient>
+  </defs>
+  <title id="title">Goldfish surrounded by sparkling bubbles</title>
+  <rect width="600" height="400" fill="url(#pond)"/>
+  <g fill="none" stroke="#e8f5d8" stroke-width="4" opacity=".9">
+    <circle cx="120" cy="113" r="20"/><circle cx="177" cy="83" r="10"/><circle cx="440" cy="112" r="16"/>
+    <circle cx="484" cy="164" r="9"/><circle cx="135" cy="188" r="8"/><circle cx="390" cy="69" r="7"/>
+  </g>
+  <g fill="#fff3c9">
+    <path d="M305 73 L312 93 L332 100 L312 107 L305 127 L298 107 L278 100 L298 93Z"/>
+    <path d="M506 235 L511 249 L525 254 L511 259 L506 273 L501 259 L487 254 L501 249Z"/>
+    <circle cx="220" cy="152" r="4"/>
+  </g>
+  <path d="M0 278 Q130 247 260 280 T520 268 T700 280 V400 H0Z" fill="#3c817e" opacity=".65"/>
+  <path d="M57 369 Q75 310 91 297 M526 370 Q517 311 493 286" fill="none" stroke="#c4da91" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#ec8c3f" stroke="#9f542f" stroke-width="5">
+    <path d="M222 260 Q274 211 359 239 Q399 256 359 282 Q282 312 222 273Z"/>
+    <path d="M234 251 Q196 218 190 197 Q228 205 251 232Z"/>
+    <path d="M233 279 Q198 307 195 326 Q231 314 254 289Z"/>
+    <path d="M354 239 Q407 212 423 225 Q406 249 379 254Z"/>
+  </g>
+  <circle cx="326" cy="245" r="5" fill="#342d34"/>
+</svg>

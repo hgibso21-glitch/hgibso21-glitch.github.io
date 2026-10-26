@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title">
+  <title id="title">Goldfish under a crescent moon</title>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#293b68"/><stop offset="1" stop-color="#477e91"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#night)"/>
+  <path d="M405 65 A68 68 0 1 0 470 166 A54 54 0 1 1 405 65Z" fill="#f5e6b7"/>
+  <g fill="#fff0bd">
+    <circle cx="126" cy="81" r="4"/><circle cx="225" cy="119" r="3"/><circle cx="510" cy="73" r="4"/>
+    <circle cx="93" cy="169" r="3"/><circle cx="338" cy="58" r="3"/>
+  </g>
+  <path d="M0 270 Q150 240 300 273 T600 260 V400 H0Z" fill="#315f70"/>
+  <g fill="#e88d43" stroke="#f3bd68" stroke-width="5">
+    <path d="M178 252 Q230 205 310 231 Q350 247 311 274 Q238 303 178 265Z"/>
+    <path d="M190 244 Q154 212 148 192 Q185 200 207 226Z"/>
+    <path d="M190 270 Q156 298 153 317 Q188 306 210 281Z"/>
+    <path d="M306 231 Q355 205 371 217 Q354 241 329 245Z"/>
+  </g>
+  <circle cx="279" cy="237" r="5" fill="#202a3d"/>
+  <path d="M58 372 Q77 311 95 306 M520 372 Q505 312 486 302 M545 372 Q554 332 567 323" fill="none" stroke="#9abd84" stroke-width="7" stroke-linecap="round"/>
+</svg>

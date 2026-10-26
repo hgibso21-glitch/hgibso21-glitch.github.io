@@ -3,25 +3,48 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Haylee Gibson's Hopeful Goldfish | ITIS3135 | Survey Form</title>
+        <title>Haylee Gibson's Hopeful Goldfish | ITIS3135 | Hopeful Goldfish Pond Survey</title>
         <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
         <link rel="manifest" href="images/site.webmanifest">
         <link rel="stylesheet" href="styles/default.css">
-        <script src="scripts/HTMLInclude.min.js"></script>
-        <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
         <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script> 
     </head>
     <body>
         <div data-include="components/header.html"></div>
         <hr>
         <main>
-            <h2>Survey Form</h2>
+            <h2>Hopeful Goldfish Pond Survey</h2>
+            <!-- The survey-form class sets the layout; IDs connect labels, controls, and the feedback handler. -->
+            <form class="survey-form" id="pond-survey"> <!--Pond Survey Id--> <!--survey-form class-->
+                <p>Tell us how to keep your pond visits hopeful and welcoming.</p>
+                <label for="visitor-name">Your name</label>
+                <input type="text" id="visitor-name" name="visitor-name" autocomplete="name" required> <!-- Visitor-name id-->
+
+                <label for="visitor-email">Email address</label>
+                <input type="email" id="visitor-email" name="visitor-email" autocomplete="email" required> <!--visitor-email id-->
+
+                <label class="checkbox-label" for="pond-updates"> <!--checkbox-label class-->
+                    <input type="checkbox" id="pond-updates" name="pond-updates"><!--pond-updates id-->
+                    I would like occasional pond updates.
+                </label>
+
+                <button type="submit">Send survey</button>
+                <p id="survey-feedback" aria-live="polite" hidden></p> <!--survey-feedback id-->
+            </form>
         </main>
         <hr>
         <div data-include="components/footer.html"></div>
         <script src="scripts/HTMLInclude.min.js"></script>
+        <script>
+            document.getElementById("pond-survey").addEventListener("submit", (event) => {
+                event.preventDefault();
+                const feedback = document.getElementById("survey-feedback");
+                feedback.textContent = "Thanks for sharing! Responses are not stored yet.";
+                feedback.hidden = false;
+            });
+        </script>
         <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     </body>
 </html>

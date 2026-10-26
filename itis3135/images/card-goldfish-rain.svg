@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title">
+  <title id="title">Goldfish in a rain-kissed pond</title>
+  <rect width="600" height="400" fill="#8eb9b4"/>
+  <path d="M0 226 Q140 190 300 225 T600 211 V400 H0Z" fill="#548f92"/>
+  <path d="M68 65 L45 136 M163 39 L140 110 M268 74 L245 145 M382 38 L359 109 M504 69 L481 140" stroke="#e4f1e4" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <g fill="none" stroke="#b8d9cf" stroke-width="4" opacity=".8">
+    <ellipse cx="104" cy="257" rx="40" ry="9"/><ellipse cx="467" cy="289" rx="56" ry="12"/>
+  </g>
+  <path d="M63 346 Q117 286 176 331 Q143 363 63 346Z M432 352 Q480 286 548 329 Q519 365 432 352Z" fill="#a9c878"/>
+  <g fill="#e9873d" stroke="#a95332" stroke-width="5">
+    <path d="M226 260 Q276 213 359 240 Q397 257 359 283 Q284 313 226 273Z"/>
+    <path d="M238 252 Q199 219 193 198 Q231 206 254 233Z"/>
+    <path d="M237 278 Q201 306 198 325 Q235 313 258 288Z"/>
+    <path d="M354 240 Q405 215 422 227 Q405 250 379 255Z"/>
+  </g>
+  <circle cx="326" cy="246" r="5" fill="#342d34"/>
+  <circle cx="439" cy="159" r="7" fill="#eef4df" opacity=".8"/>
+</svg>

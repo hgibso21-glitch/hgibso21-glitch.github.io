@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title">
+  <title id="title">Two goldfish swimming together</title>
+  <rect width="600" height="400" fill="#a6cfae"/>
+  <path d="M0 205 Q155 175 300 208 T600 197 V400 H0Z" fill="#589b91"/>
+  <path d="M68 359 Q76 276 103 250 M91 359 Q131 291 148 282 M510 359 Q490 289 466 262 M533 359 Q551 300 567 280" fill="none" stroke="#b9d58b" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#f3ad4e" stroke="#a85b35" stroke-width="5">
+    <path d="M122 250 Q165 210 232 232 Q266 248 232 271 Q170 297 122 261Z"/>
+    <path d="M132 242 Q99 215 94 196 Q127 203 148 226Z"/>
+    <path d="M130 269 Q100 293 97 310 Q128 300 150 279Z"/>
+    <path d="M230 232 Q273 210 288 220 Q273 240 251 246Z"/>
+  </g>
+  <circle cx="207" cy="238" r="5" fill="#342d34"/>
+  <g fill="#e57d3c" stroke="#9d4c33" stroke-width="5">
+    <path d="M311 285 Q353 244 419 266 Q453 282 420 304 Q357 331 311 296Z"/>
+    <path d="M321 276 Q287 248 282 230 Q315 236 337 260Z"/>
+    <path d="M319 303 Q289 327 286 345 Q318 335 339 313Z"/>
+    <path d="M417 266 Q460 243 475 254 Q460 275 438 280Z"/>
+  </g>
+  <circle cx="395" cy="272" r="5" fill="#342d34"/>
+  <circle cx="298" cy="156" r="8" fill="#e0f3df" opacity=".8"/>
+  <circle cx="322" cy="128" r="5" fill="#e0f3df" opacity=".8"/>
+</svg>
