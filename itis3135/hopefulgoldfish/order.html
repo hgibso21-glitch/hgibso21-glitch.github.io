@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn how to turn a mood, memory, or daydream into a custom Hopeful Goldfish sound postcard.">
+    <title>Hopeful Goldfish | How It Works</title>
+    <link rel="icon" type="image/svg+xml" href="images/goldfish-wave.svg">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- These divs load shared header/footer components; the skip-link class styles the bypass link and main-content is its target. IDs connect the interactive recipe form. -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div data-include="components/header.html"></div>
+    <main id="main-content">
+        <section>
+            <h2>How It Works</h2>
+            <h3>From Daydream to Download</h3>
+            <p>Start with three ingredients: a mood, a place or memory, and one sound you would like to hear in the mix. There are no musical terms to learn; a description like walking home in the snow while the city is still asleep is a perfectly good brief.</p>
+            <p>Next, the studio sends back a short sound recipe with a mood board for your approval. Once it feels right, the music is composed, mixed, and delivered as a downloadable audio file with a matching digital postcard. One small revision is included so the final piece feels like yours.</p>
+            <figure>
+                <img src="images/sound-postcard.svg" alt="A music postcard design showing a goldfish, a melody line, and a small envelope">
+                <figcaption>Your idea becomes a tiny tune to keep or send.</figcaption>
+            </figure>
+            <h3>The Three Little Steps</h3>
+            <ol>
+                <li>Share a feeling, place, or memory.</li>
+                <li>Approve a short sound recipe.</li>
+                <li>Receive your original mini-composition and illustrated cover.</li>
+            </ol>
+            <p>This is a fictional class project, so the studio is not taking real orders. The workflow describes how the concept would work.</p>
+            <h3>AI Collaboration</h3>
+            <p>AI assisted with brainstorming the music-studio concept, drafting page copy, and developing these original SVG illustrations. Example prompts asked for a whimsical, original music-making business for a hopeful goldfish mascot and accessible website copy for a custom sound-postcard studio.</p>
+            <h3>Build a Sample Sound Recipe</h3>
+            <form id="recipe-form">
+                <p>
+                    <label for="mood">Choose a mood</label>
+                    <select id="mood" name="mood">
+                        <option value="curious">Curious</option>
+                        <option value="peaceful">Peaceful</option>
+                        <option value="bright">Bright</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="setting">Name a place or memory</label>
+                    <input id="setting" name="setting" type="text" required maxlength="60" placeholder="a rainy train ride">
+                </p>
+                <p>
+                    <label for="sound">Pick a sound</label>
+                    <select id="sound" name="sound">
+                        <option value="soft hand percussion">Soft hand percussion</option>
+                        <option value="a warm synth melody">A warm synth melody</option>
+                        <option value="gentle bell tones">Gentle bell tones</option>
+                    </select>
+                </p>
+                <button type="submit">Make a sample recipe</button>
+            </form>
+            <p id="recipe-output" aria-live="polite">Your sample recipe will appear here.</p>
+            <p>This sample builder stays in your browser and does not send an order.</p>
+        </section>
+    </main>
+    <div data-include="components/footer.html"></div>
+    <script src="../scripts/HTMLInclude.min.js"></script>
+    <script src="scripts/order.js" defer></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+</body>
+</html>

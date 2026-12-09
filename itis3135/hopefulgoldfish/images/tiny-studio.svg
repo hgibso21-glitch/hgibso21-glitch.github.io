@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img">
+    <rect width="720" height="440" rx="28" fill="#21172d"/>
+    <rect x="75" y="70" width="570" height="260" rx="18" fill="#30243b"/>
+    <path d="M75 278h570v52H75z" fill="#765786"/>
+    <rect x="100" y="99" width="192" height="142" rx="10" fill="#3a284d"/>
+    <path d="M113 220c45-43 68 20 103-8s48-18 64 6v23H100v-14z" fill="#71548f"/>
+    <circle cx="240" cy="136" r="26" fill="#d6b5ff"/>
+    <path d="M340 209c28-30 79-31 105-6 8 8 8 20 0 28-26 25-77 24-105-6l-24 22v-60z" fill="#eea343"/>
+    <path d="M366 195c-3-17 9-24 21-18 8 4 12 10 14 18m-35 20c-3 17 9 24 21 18 8-4 12-10 14-18" fill="#f3bd56"/>
+    <path d="M445 199l25-19-3 27m3 9 25 19-3-27" fill="#db794e"/>
+    <circle cx="426" cy="204" r="4" fill="#110d18"/>
+    <path d="M330 369h240" stroke="#180f21" stroke-width="12" stroke-linecap="round"/>
+    <path d="M354 359v-35m25 35v-45m25 45v-30m25 30v-49m25 49v-36m25 36v-43m25 43v-28" stroke="#ee9bd7" stroke-width="7" stroke-linecap="round"/>
+    <path d="M527 118c22-26 63-17 69 11m-69-11c-22-26-63-17-69 11v4c0 38 69 71 69 71s69-33 69-71v-4" fill="none" stroke="#b991df" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="582" cy="83" r="8" fill="#ee9bd7"/>
+    <circle cx="612" cy="104" r="5" fill="#d6b5ff"/>
+</svg>
