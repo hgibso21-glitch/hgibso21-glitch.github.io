@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Haylee Gibson's Hopeful Goldfish | ITIS3135 | Pictures</title>
+
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+        <link rel="stylesheet" href="styles/default.css">
+
+        <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script> 
+    </head>
+    <body>
+        <div data-include="components/header.html"></div> <!--data include div-->
+        <hr>
+        <main>
+            <h2>Pictures</h2>
+            <p>This page explores two photographs and demonstrates how image format, file size, careful resizing, and distorted proportions affect the way images appear on a web page. Each section includes the original image, converted versions, and size comparisons.</p>
+
+            <section>
+                <h3>Exploring Image Formats with a Mountain Photo from Pexels</h3>
+                <p>I chose this mountain photograph for its dramatic peaks, clouds, and contrasting warm and cool light. It was taken by Eberhard Grossgasteiger, whose Pexels portfolio also features outdoor and mountain scenery. The image shows rugged alpine peaks partly covered by clouds; the original JPEG is 5472 × 3648 pixels and 2.78 MiB.</p>
+
+                <article>
+                    <h4>Original Image</h4>
+                    <figure>
+                        <img class="pictures-original-image" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-optimized-3200x2133.jpg" alt="Clouds and warm light surrounding rugged alpine mountain peaks"> <!--original image class-->
+                        <figcaption>Clouds drift around the rocky mountain peaks, with patches of warm light across the scene.</figcaption>
+                    </figure>
+                    <p>Click to open the original JPEG image in a new tab:</p>
+                    <div class="pictures-variant-links"> <!--link container div and picture info class--> 
+                        <a class="link" href="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger.jpg" target="_blank">Original JPEG (full resolution)</a>
+                        <a class="link" href="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-original.gif" target="_blank">Original Image as a GIF</a>
+                        <a class="link" href="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-grayscale.jpg" target="_blank">Grayscale Image</a>
+                        <a class="link" href="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-black-and-white.jpg" target="_blank">Black-and-White Image</a>
+                    </div>
+                </article>
+
+                <article>
+                    <h4>Downsizing Images with CSS</h4>
+                    <p>This is the original image, displayed at a smaller width with inline CSS. Its height remains automatic, so the browser preserves the original proportions.</p>
+                    <figure>
+                        <!-- Inline width demonstrates proportional CSS resizing; automatic height preserves the original aspect ratio. -->
+                        <img class="pictures-css-resize-image" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-optimized-3200x2133.jpg" alt="Smaller proportional display of the cloudy mountain photograph" style="width: 800px;"> <!-- CSS resizing class-->
+                        <figcaption>The web-optimized 3200 × 2133 copy is shown at a width of 800 pixels without changing its aspect ratio. The full-resolution original is available above.</figcaption>
+                    </figure>
+                </article>
+
+                <article>
+                    <h4>Proper Reduction of Image with Editor</h4>
+                    <p>This copy was resized in an image editor to 600 pixels wide. Its height was reduced proportionally to 400 pixels, creating a smaller image file that still looks natural.</p>
+                    <figure>
+                        <img class="pictures-editor-reduced-image" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-600x400.jpg" alt="Proportionally reduced 600 by 400 pixel version of the mountain photograph"> <!-- Properly reduced editor copy class-->
+                        <figcaption>Properly reduced editor copy: 600 × 400 pixels.</figcaption>
+                    </figure>
+                </article>
+
+                <article>
+                    <h4>Improper Image Proportions with CSS</h4>
+                    <p>These editor-resized copies intentionally change one dimension while leaving the other at its proper 600 × 400 size. The first pair narrows the height; the second pair narrows the width, making the mountain scene look stretched or compressed.</p>
+                    <div class="pictures-distortion-gallery"> <!--pictures distortion gallery class-->
+                        <figure class="pictures-distortion-figure"> <!--distortion figure class-->
+                            <img class="pictures-distortion-image" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-600x268.jpg" alt="Mountain photograph distorted to 600 by 268 pixels"> <!--distortion image class-->
+                            <figcaption>600 × 268: original width, height reduced by about one third.</figcaption>
+                        </figure>
+                        <figure class="pictures-distortion-figure"> <!--distortion figure class-->
+                            <img class="pictures-distortion-image" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-600x179.jpg" alt="Mountain photograph distorted to 600 by 179 pixels"> <!--distortion image class-->
+                            <figcaption>600 × 179: original width, height reduced a second time.</figcaption>
+                        </figure>
+                        <figure class="pictures-distortion-figure"> <!--distortion figure class-->
+                            <img class="pictures-distortion-image" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-402x400.jpg" alt="Mountain photograph distorted to 402 by 400 pixels"> <!--distortion image class-->
+                            <figcaption>402 × 400: original height, width reduced by about one third.</figcaption>
+                        </figure>
+                        <figure class="pictures-distortion-figure"> <!--distortion figure class-->
+                            <img class="pictures-distortion-image" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-269x400.jpg" alt="Mountain photograph distorted to 269 by 400 pixels"> <!--distortion image class-->
+                            <figcaption>269 × 400: original height, width reduced a second time.</figcaption>
+                        </figure>
+                    </div>
+                </article>
+
+                <article>
+                    <h4>Improper Enlarging with CSS</h4>
+                    <p>Both images below use the same CSS display width. The first keeps the full 600 × 400 editor-sized image, while the second starts at only 150 × 100 pixels (25% in each dimension), so enlarging it makes the loss of detail easier to see.</p>
+                    <div class="pictures-quality-comparison"> <!--pictures quality comparison class-->
+                        <figure class="pictures-quality-figure"> <!--quality figure class-->
+                            <img class="pictures-quality-image pictures-quality-image--landscape" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-600x400.jpg" alt="Full-quality 600 by 400 pixel mountain image enlarged to the comparison width">
+                            <figcaption>600 × 400 source, displayed at 300 pixels wide.</figcaption>
+                        </figure>
+                        <figure class="pictures-quality-figure"> <!--quality figure class-->
+                            <img class="pictures-quality-image pictures-quality-image--landscape" src="images/pexels-eberhardgross-12600618@eberhard-grossgasteiger-150x100-low-quality.jpg" alt="Low-resolution 150 by 100 pixel mountain image enlarged to the same comparison width"> <!--quality image class-->
+                            <figcaption>150 × 100 source, displayed at the same 300-pixel width.</figcaption>
+                        </figure>
+                    </div>
+                </article>
+            </section>
+
+            <hr>
+
+            <section>
+                <h3>Exploring Geometry with a Personal Plate-and-Hand Photo</h3>
+                <p>I chose this personal photograph because the round plate, its repeating blue pattern, and the hand beside it create a clear contrast of shapes and scale. The photo was taken by Haylee Gibson and shows a patterned disposable plate on carpet next to a hand. The full-resolution JPEG is 3024 × 4032 pixels and 1.32 MiB; this page displays an optimized 1600 × 2133 copy.</p>
+
+                <article>
+                    <h4>Original Image</h4>
+                    <figure> <!--original figure class-->
+                        <img class="pictures-original-image pictures-original-image--portrait" src="images/hand-next-to-plate@haylee-gibson-optimized-1600x2133.jpg" alt="A blue patterned round plate on carpet beside a hand"> <!--original image class-->
+                        <figcaption>A hand rests beside a round plate with a repeating blue geometric pattern.</figcaption>
+                    </figure>
+                    <p>Click to open the original JPEG image in a new tab:</p>
+                    <div class="pictures-variant-links"> <!--link container div and picture info class-->
+                        <a class="link" href="images/hand-next-to-plate@haylee-gibson.jpg" target="_blank">Original JPEG</a>
+                        <a class="link" href="images/hand-next-to-plate@haylee-gibson-original.gif" target="_blank">Original Image as a GIF</a>
+                        <a class="link" href="images/hand-next-to-plate@haylee-gibson-grayscale.jpg" target="_blank">Grayscale Image</a>
+                        <a class="link" href="images/hand-next-to-plate@haylee-gibson-black-and-white.jpg" target="_blank">Black-and-White Image</a>
+                    </div>
+                </article>
+
+                <article>
+                    <h4>Downsizing Images with CSS</h4>
+                    <p>This optimized copy is displayed at a smaller width with inline CSS. Its height remains automatic, so the browser preserves the original proportions.</p>
+                    <figure>
+                        <!-- Inline width demonstrates proportional CSS resizing; automatic height preserves the original aspect ratio. -->
+                        <img class="pictures-css-resize-image" src="images/hand-next-to-plate@haylee-gibson-optimized-1600x2133.jpg" alt="Smaller proportional display of the hand and plate photograph" style="width: 600px;"> <!-- CSS resizing class-->
+                        <figcaption>The web-optimized 1600 × 2133 copy is shown at a width of 600 pixels without changing its aspect ratio. The full-resolution original is available above.</figcaption>
+                    </figure>
+                </article>
+
+                <article>
+                    <h4>Proper Reduction of Image with Editor</h4>
+                    <p>This copy was resized in an image editor to 600 pixels wide. Its height was reduced proportionally to 800 pixels, creating a smaller image file that still looks natural.</p>
+                    <figure>
+                        <img class="pictures-editor-reduced-image" src="images/hand-next-to-plate@haylee-gibson-600x800.jpg" alt="Proportionally reduced 600 by 800 pixel version of the hand and plate photograph"> <!--editor reduced image class-->
+                        <figcaption>Properly reduced editor copy: 600 × 800 pixels.</figcaption>
+                    </figure>
+                </article>
+
+                <article>
+                    <h4>Improper Image Proportions with CSS</h4>
+                    <p>These editor-resized copies intentionally change one dimension while leaving the other at its proper 600 × 800 size. The first pair narrows the height; the second pair narrows the width, making the hand and plate look stretched or compressed.</p>
+                    <div class="pictures-distortion-gallery"> <!--distortion gallery container div class-->
+                        <figure class="pictures-distortion-figure"> <!--distortion figure class-->
+                            <img class="pictures-distortion-image" src="images/hand-next-to-plate@haylee-gibson-600x536.jpg" alt="Hand and plate photograph distorted to 600 by 536 pixels"> <!--distortion image class-->
+                            <figcaption>600 × 536: original width, height reduced by about one third.</figcaption>
+                        </figure>
+                        <figure class="pictures-distortion-figure"> <!--distortion figure class-->
+                            <img class="pictures-distortion-image" src="images/hand-next-to-plate@haylee-gibson-600x359.jpg" alt="Hand and plate photograph distorted to 600 by 359 pixels"> <!--distortion image class-->
+                            <figcaption>600 × 359: original width, height reduced a second time.</figcaption>
+                        </figure>
+                        <figure class="pictures-distortion-figure"> <!--distortion figure class-->
+                            <img class="pictures-distortion-image" src="images/hand-next-to-plate@haylee-gibson-402x800.jpg" alt="Hand and plate photograph distorted to 402 by 800 pixels"> <!--distortion image class-->
+                            <figcaption>402 × 800: original height, width reduced by about one third.</figcaption>
+                        </figure>
+                        <figure class="pictures-distortion-figure"> <!--distortion figure class-->
+                            <img class="pictures-distortion-image" src="images/hand-next-to-plate@haylee-gibson-269x800.jpg" alt="Hand and plate photograph distorted to 269 by 800 pixels"> <!--distortion image class-->
+                            <figcaption>269 × 800: original height, width reduced a second time.</figcaption>
+                        </figure>
+                    </div>
+                </article>
+
+                <article>
+                    <h4>Improper Enlarging with CSS</h4>
+                    <p>Both images below use the same CSS display width. The first keeps the full 600 × 800 editor-sized image, while the second starts at only 150 × 200 pixels (25% in each dimension), so enlarging it makes the loss of detail easier to see.</p>
+                    <div class="pictures-quality-comparison"> <!--pictures quality comparison class-->
+                        <figure class="pictures-quality-figure"> <!--quality figure class-->
+                            <img class="pictures-quality-image pictures-quality-image--portrait" src="images/hand-next-to-plate@haylee-gibson-600x800.jpg" alt="Full-quality 600 by 800 pixel hand and plate image enlarged to the comparison width"> <!--quality image class-->
+                            <figcaption>600 × 800 source, displayed at 240 pixels wide.</figcaption>
+                        </figure>
+                        <figure class="pictures-quality-figure"> <!--quality figure class-->
+                            <img class="pictures-quality-image pictures-quality-image--portrait" src="images/hand-next-to-plate@haylee-gibson-150x200-low-quality.jpg" alt="Low-resolution 150 by 200 pixel hand and plate image enlarged to the same comparison width"> <!--quality image class-->
+                            <figcaption>150 × 200 source, displayed at the same 240-pixel width.</figcaption>
+                        </figure>
+                    </div>
+                </article>
+            </section>
+        </main>
+        <hr>
+        <div data-include="components/footer.html"></div>
+        <script src="scripts/HTMLInclude.min.js"></script>
+        <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    </body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "firstName": "Haylee",
+  "middleName": "",
+  "nickname": "Haylee",
+  "lastName": "Gibson",
+  "acknowledgment": "I understand that this is a public document, and I won't put anything here I wouldn't want anyone to see.",
+  "acknowledgmentDate": "12/2/26",
+  "prettyNameDivider": "|",
+  "adjectives": "Hopeful",
+  "animal": "Goldfish",
+  "img": "images/me-with-drum.png",
+  "pictureAlt": "Haylee Gibson",
+  "caption": "Playing the Bass Drum over the summer for DCI.",
+  "personalInfo": {
+    "statement": "Hello! My name is Haylee Gibson, and I am a Computer Science student at UNC Charlotte.",
+    "personalBackground": "Lived in a surrounding area of Charlotte all my life.",
+    "professionalBackground": "I teach drums when I can, and did some research last year.",
+    "academicBackground": "Computer Science, 2029",
+    "primaryWorkComputer": "HP laptop, Windows 11, version 25H2",
+    "primaryWorkLocation": "In my dorm on campus",
+    "alternateComputerLocation": "Computers in the library"
+  },
+  "courses": [
+    {
+      "department": "ITSC",
+      "courseNumber": "2181",
+      "courseTitle": "Intro to Computer Systems",
+      "reasonForTaking": "For my major, but also interested in both the hardware and software of computers."
+    },
+    {
+      "department": "STAT",
+      "courseNumber": "2122",
+      "courseTitle": "Intro to Prob and Stat",
+      "reasonForTaking": "Last math needed."
+    },
+    {
+      "department": "CJUS",
+      "courseNumber": "1511",
+      "courseTitle": "Foundations of CJ",
+      "reasonForTaking": "Gen ed and an opportunity to explore criminal justice."
+    }
+  ],
+  "quote": "Just be a rock",
+  "quoteAuthor": "Jobu Tupaki, Everything Everywhere All at Once",
+  "funnyItem": "I quoted my favorite movie for the introduction assignment.",
+  "somethingToShare": "",
+  "footerLinks": [
+    {
+      "label": "CLT Web",
+      "url": "https://webpages.charlotte.edu/hgibso21/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/hgibso21-glitch"
+    },
+    {
+      "label": "GitHub.io",
+      "url": "https://hgibso21-glitch.github.io/"
+    },
+    {
+      "label": "ITIS3135",
+      "url": "https://hgibso21-glitch.github.io/itis3135/"
+    },
+    {
+      "label": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/hgibso21"
+    }
+  ]
+}

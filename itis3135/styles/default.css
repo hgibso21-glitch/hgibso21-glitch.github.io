@@ -245,6 +245,24 @@ figcaption{
     outline: 3px solid var(--color1-light);
     outline-offset: 2px;
 }
+.generated-output{
+    margin-top: 1.5rem;
+    text-align: left;
+}
+.generated-output > div{
+    margin-bottom: 1rem;
+}
+.generated-output label{
+    display: block;
+    margin-bottom: 0.35rem;
+}
+.generated-output-code{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 50rem;
+    font-family: monospace;
+    white-space: pre;
+}
 .footer-links,
 .validation-links{
     display: flex;
@@ -263,6 +281,107 @@ a:focus-visible{
 }
 .links a:focus-visible{
     outline-color: var(--color-lighest);
+}
+.pictures-original-image{
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 0 auto;
+}
+.pictures-original-image-portrait{
+    max-width: 600px;
+}
+.pictures-variant-links,
+.pictures-distortion-gallery,
+.pictures-quality-comparison{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+.pictures-css-resize-image{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+.pictures-editor-reduced-image{
+    display: block;
+    width: 600px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+.pictures-distortion-figure{
+    flex: 1 1 180px;
+    max-width: 220px;
+    margin: 0;
+}
+.pictures-distortion-image{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.pictures-quality-figure{
+    margin: 0;
+}
+.pictures-quality-image{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.pictures-quality-image-landscape{
+    width: 300px;
+}
+.pictures-quality-image-portrait{
+    width: 240px;
+}
+#introduction-form{
+    display: grid;
+    gap: 1rem;
+    max-width: 50rem;
+    margin: 0 auto;
+    text-align: left;
+}
+#introduction-form fieldset{
+    display: grid;
+    gap: 0.6rem;
+    border: 2px solid var(--color1-light);
+    border-radius: 8px;
+}
+#introduction-form input,
+#introduction-form textarea{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.5rem;
+}
+.course-row,
+.footer-link-row{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+}
+.course-row label,
+.footer-link-row label{
+    display: grid;
+    gap: 0.35rem;
+}
+.course-row button,
+.form-buttons button,
+#add-course{
+    width: fit-content;
+    padding: 0.5rem 0.75rem;
+}
+.form-buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+#picture-preview{
+    max-width: 240px;
+    border-radius: 8px;
 }
 @media (min-width: 600px) {
     main{

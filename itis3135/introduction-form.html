@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Haylee Gibson's Hopeful Goldfish | ITIS3135 | Introduction Form</title>
+
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+        <link rel="stylesheet" href="styles/default.css">
+
+        <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script> 
+    </head>
+    <body>
+        <div data-include="components/header.html"></div> <!-- Header include div-->
+        <hr>
+        <main>
+            <h2>Introduction Form</h2>
+            <h3>Please Submit The Form Below.</h3>
+            <form id="introduction-form" action="#" method="post">
+                <fieldset>
+                    <legend>Identity</legend>
+                    <label for="first-name">First Name:</label>
+                    <input type="text" id="first-name" name="first-name" value="Haylee" placeholder="First name" required>
+                    <label for="middle-name">Middle Name:</label>
+                    <input type="text" id="middle-name" name="middle-name" value="" placeholder="Middle name">
+                    <label for="nickname">Nickname/Preferred Name:</label>
+                    <input type="text" id="nickname" name="nickname" value="Haylee" placeholder="Preferred name">
+                    <label for="last-name">Last Name:</label>
+                    <input type="text" id="last-name" name="last-name" value="Gibson" placeholder="Last name" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Acknowledgement and Mascot</legend>
+                    <label for="acknowledgement">Acknowledgement Statement:</label>
+                    <input type="text" id="acknowledgement" name="acknowledgement" value="I understand that this is a public document, and I won't put anything here I wouldn't want anyone to see." placeholder="Acknowledgement statement" required>
+                    <label for="acknowledgement-date">Acknowledgement Date:</label>
+                    <input type="text" id="acknowledgement-date" name="acknowledgement-date" value="12/2/26" placeholder="MM/DD/YY" pattern="\d{1,2}/\d{1,2}/\d{2}" title="Enter a date as MM/DD/YY" required>
+                    <label for="mascot-adjective">Mascot Adjective:</label>
+                    <input type="text" id="mascot-adjective" name="mascot-adjective" value="Hopeful" placeholder="Mascot adjective" required>
+                    <label for="mascot-animal">Mascot Animal:</label>
+                    <input type="text" id="mascot-animal" name="mascot-animal" value="Goldfish" placeholder="Mascot animal" required>
+                    <label for="pretty-name-divider">Name Divider:</label>
+                    <input type="text" id="pretty-name-divider" name="pretty-name-divider" value="|" placeholder="|">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Picture</legend>
+                    <label for="picture-upload">Upload a Picture:</label>
+                    <input type="file" id="picture-upload" name="picture-upload" accept="image/*">
+                    <input type="hidden" id="picture-data" name="picture-data" value="images/me-with-drum.png">
+                    <label for="picture-alt">Picture Alt Text:</label>
+                    <input type="text" id="picture-alt" name="picture-alt" value="Haylee Gibson" placeholder="Describe the picture" required>
+                    <label for="picture-caption">Picture Caption:</label>
+                    <input type="text" id="picture-caption" name="picture-caption" value="Playing the Bass Drum over the summer for DCI." placeholder="Picture caption" required>
+                    <img id="picture-preview" src="images/me-with-drum.png" alt="Current introduction picture">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Introduction Information</legend>
+                    <label for="personal-statement">Personal Statement:</label>
+                    <textarea id="personal-statement" name="personal-statement" required>Hello! My name is Haylee Gibson, and I am a Computer Science student at UNC Charlotte.</textarea>
+                    <label for="personal-background">Personal Background:</label>
+                    <input type="text" id="personal-background" name="personal-background" value="Lived in a surrounding area of Charlotte all my life." placeholder="Personal background" required>
+                    <label for="professional-background">Professional Background:</label>
+                    <input type="text" id="professional-background" name="professional-background" value="I teach drums when I can, and did some research last year." placeholder="Professional background" required>
+                    <label for="academic-background">Academic Background:</label>
+                    <input type="text" id="academic-background" name="academic-background" value="Computer Science, 2029" placeholder="Academic background" required>
+                    <label for="primary-work-computer">Primary Work Computer:</label>
+                    <input type="text" id="primary-work-computer" name="primary-work-computer" value="HP laptop, Windows 11, version 25H2" placeholder="Computer type, OS, and version" required>
+                    <label for="primary-work-location">Primary Work Location:</label>
+                    <input type="text" id="primary-work-location" name="primary-work-location" value="In my dorm on campus" placeholder="Primary work location" required>
+                    <label for="alternate-computer-location">Alternate Computer:</label>
+                    <input type="text" id="alternate-computer-location" name="alternate-computer-location" value="Computers in the library" placeholder="Alternate computer location" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Courses</legend>
+                    <div id="courses-container">
+                        <div class="course-row" data-course-row>
+                            <label>Department<input type="text" name="course-department" value="ITSC" required></label>
+                            <label>Course Number<input type="text" name="course-number" value="2181" required></label>
+                            <label>Course Name<input type="text" name="course-title" value="Intro to Computer Systems" required></label>
+                            <label>Reason for Taking<textarea name="course-reason" required>For my major, but also interested in both the hardware and software of computers.</textarea></label>
+                            <button type="button" class="remove-course">Delete Course</button>
+                        </div>
+                        <div class="course-row" data-course-row>
+                            <label>Department<input type="text" name="course-department" value="STAT" required></label>
+                            <label>Course Number<input type="text" name="course-number" value="2122" required></label>
+                            <label>Course Name<input type="text" name="course-title" value="Intro to Prob and Stat" required></label>
+                            <label>Reason for Taking<textarea name="course-reason" required>Last math needed.</textarea></label>
+                            <button type="button" class="remove-course">Delete Course</button>
+                        </div>
+                        <div class="course-row" data-course-row>
+                            <label>Department<input type="text" name="course-department" value="CJUS" required></label>
+                            <label>Course Number<input type="text" name="course-number" value="1511" required></label>
+                            <label>Course Name<input type="text" name="course-title" value="Foundations of CJ" required></label>
+                            <label>Reason for Taking<textarea name="course-reason" required>Gen ed and an opportunity to explore criminal justice.</textarea></label>
+                            <button type="button" class="remove-course">Delete Course</button>
+                        </div>
+                    </div>
+                    <button type="button" id="add-course">Add Course</button>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Quote and Personal Items</legend>
+                    <label for="quote">Quote:</label>
+                    <input type="text" id="quote" name="quote" value="Just be a rock" placeholder="Favorite quote" required>
+                    <label for="quote-author">Quote Author:</label>
+                    <input type="text" id="quote-author" name="quote-author" value="Jobu Tupaki, Everything Everywhere All at Once" placeholder="Quote author" required>
+                    <label for="funny-item">Funny/Interesting Item:</label>
+                    <input type="text" id="funny-item" name="funny-item" value="I quoted my favorite movie for the introduction assignment." placeholder="Funny or interesting item">
+                    <label for="something-to-share">Something to Share:</label>
+                    <input type="text" id="something-to-share" name="something-to-share" value="" placeholder="Something else to share">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Footer Links</legend>
+                    <div class="footer-link-row">
+                        <label>Label <input type="text" name="footer-label" value="CLT Web" required></label>
+                        <label>URL <input type="url" name="footer-url" value="https://webpages.charlotte.edu/hgibso21/" required></label>
+                    </div>
+                    <div class="footer-link-row">
+                        <label>Label <input type="text" name="footer-label" value="GitHub" required></label>
+                        <label>URL <input type="url" name="footer-url" value="https://github.com/hgibso21-glitch" required></label>
+                    </div>
+                    <div class="footer-link-row">
+                        <label>Label <input type="text" name="footer-label" value="GitHub.io" required></label>
+                        <label>URL <input type="url" name="footer-url" value="https://hgibso21-glitch.github.io/" required></label>
+                    </div>
+                    <div class="footer-link-row">
+                        <label>Label <input type="text" name="footer-label" value="ITIS3135" required></label>
+                        <label>URL <input type="url" name="footer-url" value="https://hgibso21-glitch.github.io/itis3135/" required></label>
+                    </div>
+                    <div class="footer-link-row">
+                        <label>Label <input type="text" name="footer-label" value="freeCodeCamp" required></label>
+                        <label>URL <input type="url" name="footer-url" value="https://www.freecodecamp.org/hgibso21" required></label>
+                    </div>
+                </fieldset>
+
+                <div class="form-buttons">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                    <button type="button" id="clear-form">Clear</button>
+                    <button type="button" data-output-format="html">Generate HTML</button>
+                    <button type="button" data-output-format="json">Generate JSON</button>
+                    <button type="button" data-output-format="xml">Generate XML</button>
+                </div>
+            </form>
+            <div id="generated-output" class="generated-output" aria-live="polite"></div> <!-- Generated output container id-->
+        </main>
+        <hr>
+        <div data-include="components/footer.html"></div>
+        <script src="scripts/HTMLInclude.min.js"></script>
+        <script src="scripts/introduction-form.js?v=2" defer></script>
+        <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    </body>
+</html>
